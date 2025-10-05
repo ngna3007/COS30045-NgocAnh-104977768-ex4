@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.2 - D3 Manipulation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        .content-container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        div {
+            margin: 20px 0;
+        }
+        p {
+            line-height: 1.6;
+        }
+        svg {
+            border: 1px solid #ccc;
+            margin: 20px 0;
+        }
+        .info-box {
+            background-color: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Energy Consumption Information</h1>
+
+    <div class="content-container">
+        <h2>Welcome to Energy Consumption Insights</h2>
+        <p>Understanding your TV's energy consumption can help you save money and reduce your carbon footprint.</p>
+
+        <div>
+            <h3>Why Energy Efficiency Matters</h3>
+            <p>Energy-efficient appliances can significantly reduce your electricity bills while maintaining superior performance.</p>
+        </div>
+
+        <div class="info-box">
+            <h3>Did You Know?</h3>
+            <p>Modern LED and OLED TVs offer significant energy savings compared to older plasma and LCD models.</p>
+        </div>
+    </div>
+
+    <svg width="600" height="300">
+        <!-- D3 will add elements here -->
+    </svg>
+
+    <!-- Load D3.js library -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <!-- Load our D3 code -->
+    <script src="exercise4.2.js"></script>
+</body>
+</html>

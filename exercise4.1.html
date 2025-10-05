@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.1 - SVG Shapes</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f0f0f0;
+        }
+        h1 {
+            color: #333;
+        }
+        .svg-container {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+        h2 {
+            color: #555;
+            margin-top: 0;
+        }
+        .annotation-section {
+            margin-top: 30px;
+        }
+        .note {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Exercise 4.1: SVG Shapes - House and Garden</h1>
+
+    <div class="svg-container">
+        <h2>My House and Garden</h2>
+        <svg width="800" height="600" style="border: 1px solid #ccc;">
+            <!-- Sky background -->
+            <rect x="0" y="0" width="800" height="400" fill="#87CEEB" />
+
+            <!-- Sun -->
+            <circle cx="700" cy="80" r="40" fill="#FFD700" stroke="#FFA500" stroke-width="3" />
+
+            <!-- Clouds -->
+            <ellipse cx="150" cy="100" rx="40" ry="25" fill="white" opacity="0.8" />
+            <ellipse cx="180" cy="95" rx="35" ry="20" fill="white" opacity="0.8" />
+            <ellipse cx="170" cy="110" rx="30" ry="18" fill="white" opacity="0.8" />
+
+            <ellipse cx="450" cy="130" rx="45" ry="28" fill="white" opacity="0.8" />
+            <ellipse cx="485" cy="125" rx="38" ry="22" fill="white" opacity="0.8" />
+            <ellipse cx="475" cy="140" rx="32" ry="20" fill="white" opacity="0.8" />
+
+            <!-- Ground/Grass -->
+            <rect x="0" y="400" width="800" height="200" fill="#90EE90" />
+
+            <!-- Garden path -->
+            <path d="M 350 600 Q 380 500 400 400" fill="none" stroke="#D2B48C" stroke-width="40" />
+            <path d="M 350 600 Q 380 500 400 400" fill="none" stroke="#C19A6B" stroke-width="35" />
+
+            <!-- House main body (rectangle) -->
+            <rect x="200" y="250" width="300" height="200" fill="#F4A460" stroke="#8B4513" stroke-width="3" />
+
+            <!-- Roof (polygon) -->
+            <polygon points="200,250 350,150 500,250" fill="#8B4513" stroke="#654321" stroke-width="3" />
+
+            <!-- Chimney (rectangle) -->
+            <rect x="420" y="180" width="40" height="80" fill="#8B0000" stroke="#654321" stroke-width="2" />
+            <rect x="415" y="175" width="50" height="10" fill="#654321" />
+
+            <!-- Door (rectangle with decorative elements) -->
+            <rect x="320" y="370" width="60" height="80" fill="#8B4513" stroke="#654321" stroke-width="2" rx="5" />
+            <circle cx="365" cy="410" r="4" fill="#FFD700" />
+
+            <!-- Window group 1 (left window) -->
+            <g id="window1" transform="translate(240, 300)">
+                <rect x="0" y="0" width="50" height="50" fill="#87CEEB" stroke="#654321" stroke-width="2" />
+                <line x1="25" y1="0" x2="25" y2="50" stroke="#654321" stroke-width="2" />
+                <line x1="0" y1="25" x2="50" y2="25" stroke="#654321" stroke-width="2" />
+            </g>
+
+            <!-- Window group 2 (right window) -->
+            <g id="window2" transform="translate(410, 300)">
+                <rect x="0" y="0" width="50" height="50" fill="#87CEEB" stroke="#654321" stroke-width="2" />
+                <line x1="25" y1="0" x2="25" y2="50" stroke="#654321" stroke-width="2" />
+                <line x1="0" y1="25" x2="50" y2="25" stroke="#654321" stroke-width="2" />
+            </g>
+
+            <!-- Tree (circle for leaves, line for trunk) -->
+            <line x1="100" y1="400" x2="100" y2="320" stroke="#8B4513" stroke-width="15" />
+            <circle cx="100" cy="310" r="50" fill="#228B22" stroke="#006400" stroke-width="2" />
+            <circle cx="80" cy="290" r="35" fill="#228B22" stroke="#006400" stroke-width="2" />
+            <circle cx="120" cy="290" r="35" fill="#228B22" stroke="#006400" stroke-width="2" />
+
+            <!-- Flowers (circles for petals, small circle for center) -->
+            <g id="flower1" transform="translate(550, 480)">
+                <line x1="0" y1="0" x2="0" y2="30" stroke="#228B22" stroke-width="2" />
+                <circle cx="-8" cy="-8" r="8" fill="#FF69B4" />
+                <circle cx="8" cy="-8" r="8" fill="#FF69B4" />
+                <circle cx="-8" cy="8" r="8" fill="#FF69B4" />
+                <circle cx="8" cy="8" r="8" fill="#FF69B4" />
+                <circle cx="0" cy="0" r="6" fill="#FFD700" />
+            </g>
+
+            <g id="flower2" transform="translate(600, 490)">
+                <line x1="0" y1="0" x2="0" y2="25" stroke="#228B22" stroke-width="2" />
+                <circle cx="-7" cy="-7" r="7" fill="#FF1493" />
+                <circle cx="7" cy="-7" r="7" fill="#FF1493" />
+                <circle cx="-7" cy="7" r="7" fill="#FF1493" />
+                <circle cx="7" cy="7" r="7" fill="#FF1493" />
+                <circle cx="0" cy="0" r="5" fill="#FFD700" />
+            </g>
+
+            <g id="flower3" transform="translate(575, 500)">
+                <line x1="0" y1="0" x2="0" y2="20" stroke="#228B22" stroke-width="2" />
+                <circle cx="-6" cy="-6" r="6" fill="#FF69B4" />
+                <circle cx="6" cy="-6" r="6" fill="#FF69B4" />
+                <circle cx="-6" cy="6" r="6" fill="#FF69B4" />
+                <circle cx="6" cy="6" r="6" fill="#FF69B4" />
+                <circle cx="0" cy="0" r="4" fill="#FFD700" />
+            </g>
+
+            <!-- Fence (using lines and rectangles) -->
+            <g id="fence">
+                <rect x="50" y="440" width="10" height="60" fill="#8B4513" />
+                <rect x="75" y="445" width="10" height="55" fill="#8B4513" />
+                <rect x="100" y="440" width="10" height="60" fill="#8B4513" />
+                <rect x="125" y="445" width="10" height="55" fill="#8B4513" />
+                <rect x="150" y="440" width="10" height="60" fill="#8B4513" />
+                <rect x="40" y="455" width="125" height="8" fill="#A0522D" />
+                <rect x="40" y="475" width="125" height="8" fill="#A0522D" />
+            </g>
+
+            <!-- Text label -->
+            <text x="350" y="580" font-family="Arial" font-size="24" font-weight="bold" fill="#654321" text-anchor="middle">
+                Sweet Home
+            </text>
+        </svg>
+    </div>
+
+    <div class="note">
+        <h3>SVG Shapes Used:</h3>
+        <ul>
+            <li><strong>&lt;rect&gt;</strong> - Used for: sky background, ground, house body, door, windows, chimney, fence posts</li>
+            <li><strong>&lt;circle&gt;</strong> - Used for: sun, tree foliage, flower petals, door knob</li>
+            <li><strong>&lt;ellipse&gt;</strong> - Used for: clouds</li>
+            <li><strong>&lt;polygon&gt;</strong> - Used for: roof</li>
+            <li><strong>&lt;line&gt;</strong> - Used for: tree trunk, window frames, flower stems</li>
+            <li><strong>&lt;path&gt;</strong> - Used for: garden path</li>
+            <li><strong>&lt;g&gt;</strong> (group) - Used for: windows, flowers, fence (for easy styling and positioning)</li>
+            <li><strong>&lt;text&gt;</strong> - Used for: house label</li>
+        </ul>
+    </div>
+
+    <div class="annotation-section">
+        <h2>Coordinate System Annotation</h2>
+        <p><strong>Note:</strong> Screenshots showing coordinate annotations would be added here. The SVG coordinate system starts at (0,0) in the top-left corner, with x increasing to the right and y increasing downward.</p>
+
+        <h3>Key Coordinate Examples:</h3>
+        <ul>
+            <li><strong>Circle (Sun):</strong> cx="700" cy="80" r="40" - Center at x=700, y=80 with radius 40</li>
+            <li><strong>Rectangle (House):</strong> x="200" y="250" width="300" height="200" - Top-left corner at (200, 250)</li>
+            <li><strong>Polygon (Roof):</strong> points="200,250 350,150 500,250" - Three points forming a triangle</li>
+            <li><strong>Group &lt;g&gt; (Windows):</strong> transform="translate(240, 300)" - Moves entire group to (240, 300)</li>
+            <li><strong>Text:</strong> x="350" y="580" text-anchor="middle" - Centered at x=350, baseline at y=580</li>
+        </ul>
+    </div>
+</body>
+</html>

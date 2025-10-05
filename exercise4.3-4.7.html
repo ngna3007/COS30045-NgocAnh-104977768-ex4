@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 4.3-4.7 - D3 Bar Chart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>TV Brand Distribution - D3 Bar Chart</h1>
+
+    <div class="info-section">
+        <h2>About This Visualization</h2>
+        <p>This interactive bar chart shows the distribution of TV brands in the Australian/New Zealand energy rating database. The data has been loaded from a CSV file and processed using D3.js to create a responsive, scaled visualization.</p>
+
+        <div class="features">
+            <h3>D3 Features Demonstrated:</h3>
+            <ul>
+                <li>Loading data from CSV files</li>
+                <li>Data type conversion and sorting</li>
+                <li>Linear scales for continuous data</li>
+                <li>Band scales for categorical data</li>
+                <li>Data binding and joining</li>
+                <li>Dynamic SVG generation</li>
+                <li>Grouped elements for labels and bars</li>
+                <li>Responsive viewBox implementation</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Container for our responsive SVG -->
+    <div class="responsive-svg-container"></div>
+
+    <!-- Load D3.js library -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <!-- Load our D3 chart code -->
+    <script src="exercise4.3-4.7.js"></script>
+</body>
+</html>
